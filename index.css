@@ -1,0 +1,51 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-image: linear-gradient(to right, rgb(50, 47, 47),black);
+}
+
+.container{
+  background-image: linear-gradient(to right , rgba(76, 74, 74, 0.6), rgba(0, 0, 0, 0.8)), url(https://wallpapers.com/images/hd/abdul-kalam-hd-sweet-smile-gpzukbj5cz929aar.jpg);
+   /* Replace with actual image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  /* color: white; */
+  padding: 50px;
+  box-sizing: border-box;
+}
+footer{
+    text-align: center;
+}
+p ,footer, ul, h2{
+    margin-top: 20px;
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: width 0.9s ease;
+}
+li{
+    list-style: none;
+}
+.heading1:hover p , .heading1:hover footer, .heading1:hover ul,li ,.heading1:hover h2{
+  filter: opacity(1);
+  width: 100%; /* or whatever width you want */
+  /* text-shadow: 0px 0px 50px rgb(255, 255, 255);     */
+  transform: scale(1.1) ease 2s;
+  
+}
+
+.container:hover{
+    cursor:pointer;
+}
+.ul1{
+  color: #ff671f;
+}
+.ul2{
+  color: #FFFFFF;
+}
+.ul3{
+  color:  #046A38;
+}
